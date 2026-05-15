@@ -1,0 +1,8 @@
+Video URL:
+https://fifty435388f.github.io/player/?list=https://raw.githubusercontent.com/fifty435388f/c0a945a5f7e91588/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://fifty435388f.github.io/player/?list=https://raw.githubusercontent.com/fifty435388f/c0a945a5f7e91588/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Subtitle 1): https://user-images.dizzyhost.tech/subtitles/c195497da90ebdd8a7a82d3c3d1d1b0d.srt
